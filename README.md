@@ -1,1 +1,0 @@
-# K24-CNTT3_DEVOPS_DanhGiaNangLuc
